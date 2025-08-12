@@ -1,0 +1,48 @@
+* { /** This is the universal selector styling **/
+box-sizing:border-box;
+margin:0;
+padding:0;
+}
+
+body { /** This is the body styling **/
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  padding:0 30px;
+  background-color:aliceblue;
+  
+}
+
+main { /** This is the main content styling **/
+  margin-top: 60px;
+}
+
+#rides, #delivery, #emergency { /** This is the services styling **/
+margin-top: 40px;
+margin-bottom: 15px;
+}
+
+nav { /** This is the navigation bar styling **/
+  margin-bottom: 30px;
+}
+
+h1 { /** This is the header (heading) styling **/
+  font-size:30px;
+}
+h2 {/** This is the main heading styling **/
+  font-size:25px;
+}
+h3 { /**  This is the section heading styling **/
+  font-size:20px;
+}
+
+button { /**  This is the button styling **/
+  background-color: rgb(72, 97, 97);
+  color: white;
+  border: none;
+  padding: 5px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover { /**  This is a hover effect for the button **/
+  background-color: deepskyblue;
+}
